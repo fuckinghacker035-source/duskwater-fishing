@@ -1,0 +1,14 @@
+/* Duskwater page shell: the canvas is the game; this only frames it. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #101820; height: 100%; }
+body {
+  display: grid; place-items: center; min-height: 100vh;
+  font-family: Georgia, 'Times New Roman', serif; color: #d8e4e0;
+}
+#stage { width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: #1b2a33; cursor: pointer; user-select: none; -webkit-user-select: none;
+  touch-action: none;
+}
+#fallback { display: none; }
